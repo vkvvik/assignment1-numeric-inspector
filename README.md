@@ -45,6 +45,7 @@ how many digits they use:
 
 
 **2. Convert 42 to binary and hexadecimal**
+
 Binary: divide by 2 and write the remainders from bottom to top.
 ```
 42/2 = 21 r 0
@@ -66,6 +67,7 @@ Hexadecimal:
 
 
 **3. How many bits are contained in a byte, word, doubleword, and quadword?**
+
 ```
 Byte = 8 bit
 Word = 16 bit
@@ -75,15 +77,18 @@ Quadword = 64 bit
 
 
 **4. What is the difference between signed and unsigned integers?**
+
 Unsigned: only 0 and positive numbers (byte: 0 to 255).
 Signed: negative and positive numbers (byte: -128 to 127).
 
 
 **5. How is a negative integer represented using two's complement?**
+
 Take the positive number, flip all bits, add 1.
 
 
 **6. Why does x86-64 use little-endian byte ordering?**
+
 The CPU adds and carries from the lowest byte, so it is faster to have
 that byte first. Intel kept it for compatibility with older CPUs.
 
@@ -94,12 +99,14 @@ qword_value = 0x1122334455667788 in memory:
 ```
 
 **7. Explain the difference between a CPU register and a memory location.**
+
 A register is a small, very fast storage inside the CPU (only 16 general-purpose).
 Memory is large but slower. The CPU can calculate only with registers,
 so values are loaded from memory into registers and stored back.
 
 
 **8. What happens when a value is loaded into a 64-bit register using MOVZX?**
+
 The small value goes into the low part of the register, and all
 upper bits are filled with zeros.
 
@@ -111,6 +118,7 @@ rax = 0x000000000000002A
 
 
 **9. What is the difference between MOV and MOVZX?**
+
 MOV copies a value, and both operands must be the same size.
 MOVZX copies a smaller value (byte or word) into a bigger register
 and fills the upper bits with zeros.
@@ -118,6 +126,7 @@ and fills the upper bits with zeros.
 
 
 **10. What is the role of the instruction pointer and general-purpose registers in program execution?**
+
 The instruction pointer (RIP) holds the address of the next instruction,
 so the CPU knows what to run next.
 General-purpose registers (RAX, RCX, RDX...) hold the data the CPU
@@ -177,6 +186,6 @@ works with: loaded values and results.
 
 ## F. Reflection
 
-I learned that programming in Assembly Language harder than Python. I found out about how CPU works, Registers, Memory and etc. Data stored in memory but CPU works with it in registers and then stored it back to memory. I faced a few problems but tried to found the solutions. I understood why sizes are important: byte, word, dword and qword need different instructions, for example MOVZX for small values and MOV for 32 and 64 bits.  The hardest parts for me were MOVZX, square brackets for memory and
+I learned that programming in Assembly Language is harder than Python. I found out about how CPU works, Registers, Memory and etc. Data stored in memory but CPU works with it in registers and then stored it back to memory. I faced a few problems but tried to find the solutions. I understood why sizes are important: byte, word, dword and qword need different instructions, for example MOVZX for small values and MOV for 32 and 64 bits.  The hardest parts for me were MOVZX, square brackets for memory and
 the DIV instruction. I also learned that some registers like RSP and RBP should not be used. 
 Compared to Python, assembly is much more complicated: one line in Python like a = b + c needs several instructions here.
