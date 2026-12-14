@@ -13,8 +13,7 @@ The program:
 - does addition, subtraction, multiplication and division
 - does one signed operation with a negative number
 
-The program does not print anything. All results are checked
-in the SASM debugger.
+The program does not print anything. All results in the SASM debugger.
 
 
 
