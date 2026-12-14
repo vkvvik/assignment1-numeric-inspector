@@ -7,7 +7,7 @@ The program shows how different data types are stored in memory
 and how the processor does arithmetic using registers.
 
 The program:
-- declares variables of different sizes (byte, word, dword, qword)
+- declares variables of different sizes
 - loads them into registers using MOV and MOVZX
 - stores them into new memory variables
 - does addition, subtraction, multiplication and division
